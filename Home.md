@@ -1,4 +1,6 @@
-# Results of Parameter Test
+# Practical Implementation of Space Efficient Dynamic Keyword Dictionaries
+
+## Results of Parameter Test
 
 |Results|Results|
 |:-:|:-:|
