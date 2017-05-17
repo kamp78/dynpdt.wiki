@@ -1,6 +1,4 @@
-Welcome to the dynpdt wiki!
-
-# Results of Parameter Tests
+# Results of Parameter Test
 
 |Results|Results|
 |:-:|:-:|
